@@ -32,6 +32,7 @@
 | [LuxDeck](https://github.com/htani0817/LuxDeck) | Windows 11 向けのモニター明るさ調整（DDC/CI でモニターごとの明るさ・コントラスト、プリセット、ホットキー） |
 | [IslandBar](https://github.com/htani0817/IslandBar) | 画面の上端中央に、再生中の曲と通知を出す常駐アプリ（β版） |
 | [StreamStatus](https://github.com/htani0817/StreamStatus) | Twitch の配信タイトル・カテゴリ・タグをプリセットから一発で切り替えるアプリ（配信回数の自動挿入、告知文のコピー） |
+| [pdf-app](https://github.com/htani0817/pdf-app) | 通信をしない PDF 編集アプリ。書き込み・ページの整理・分割・結合・2 つの版の比較・OCR（β版） |
 
 ### AWS
 
