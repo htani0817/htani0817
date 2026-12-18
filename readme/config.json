@@ -1,0 +1,57 @@
+{
+  "user": "htani0817",
+  "display_name": "htani0817",
+  "tagline": "",
+  "hide_topic": "profile-hide",
+  "exclude": ["htani0817"],
+  "recent_count": 7,
+  "categories": [
+    {
+      "slug": "minecraft",
+      "label": "Minecraft",
+      "short": "Minecraft の Mod",
+      "prefix": ["mc-"],
+      "topics": ["minecraft", "minecraft-mod", "minecraft-plugin", "neoforge", "paper"],
+      "keywords": ["Minecraft"]
+    },
+    {
+      "slug": "fivem",
+      "label": "FiveM",
+      "short": "FiveM のスクリプト",
+      "prefix": ["FiveM-"],
+      "topics": ["fivem", "fivem-script", "qbox"],
+      "keywords": ["FiveM"]
+    },
+    {
+      "slug": "aws",
+      "label": "AWS・ブラウザ拡張",
+      "short": "AWS まわりの道具",
+      "prefix": ["aws-"],
+      "topics": ["aws", "chrome-extension"],
+      "keywords": ["AWS", "Chrome 拡張"]
+    },
+    {
+      "slug": "windows",
+      "label": "Windows アプリ",
+      "short": "Windows アプリ",
+      "prefix": [],
+      "topics": ["windows", "windows-app", "windows-11"],
+      "keywords": ["Windows"]
+    },
+    {
+      "slug": "misc",
+      "label": "ゲームサーバー・Bot・その他",
+      "short": "",
+      "fallback": true
+    }
+  ],
+  "descriptions": {
+    "FiveM-ta-movie-player": "ゲーム内で YouTube・Twitch の動画を視聴・共有するスクリプト。近くの人と再生位置を同期、街にスクリーンも置ける",
+    "discord-youtube-bot": "Discord で共有された曲を YouTube のプレイリストに登録する Bot",
+    "click-game": "Amazon Q CLI で作ったクリックゲーム"
+  },
+  "links": [
+    { "label": "X", "url": "https://x.com/tani_stream_00" },
+    { "label": "Qiita", "url": "https://qiita.com/htani0817" }
+  ]
+}
