@@ -1,50 +1,26 @@
-## 作ったもの
+<!-- profile:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/hero-dark.svg"><img src="assets/gen/hero-light.svg" width="100%" alt="htani0817 — AWS インフラエンジニア"></picture>
 
-### Minecraft
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/stats-dark.svg"><img src="assets/gen/stats-light.svg" width="100%" alt="Activity — 過去1年のコントリビューション 292 / コミット 189 / 言語: Rust 24.0%, JavaScript 19.8%, Java 15.3%, Lua 13.8%, C# 10.9%, CSS 4.9%, その他 11.4%"></picture>
 
-| リポジトリ | 内容 |
-| --- | --- |
-| [mc-voice-chat](https://github.com/htani0817/mc-voice-chat) | 近くにいるプレイヤーとだけ話せるボイスチャット Mod（NeoForge 26.2）。通話とパーティーVCも |
-| [mc-portal-check](https://github.com/htani0817/mc-portal-check) | ネザーゲートを建てる前に、既存ゲートとの干渉を画面に出す Mod（NeoForge 26.2） |
-| [mc-rest-api](https://github.com/htani0817/mc-rest-api) | サーバーの情報取得と操作を REST API（JSON）で行えるサーバー専用 Mod（NeoForge 26.2） |
-| [mc-server-manager](https://github.com/htani0817/mc-server-manager) | サーバーの管理画面をサーバーの中から配信するサーバー専用 Mod（mc-rest-api が必要） |
-| [mc-player-sync](https://github.com/htani0817/mc-player-sync) | インベントリ・経験値・体力などを MySQL / MariaDB で複数サーバーに同期する Bukkit / Paper プラグイン |
-| [mc-server-link](https://github.com/htani0817/mc-server-link) | 別々に建てたサーバー同士を、プロキシなしで行き来できるようにする Mod（NeoForge 26.2）。行き先が落ちたらロビーへつなぎ直す |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/recent-dark.svg"><img src="assets/gen/recent-light.svg" width="100%" alt="最近の動き — 2026-12-15 FiveM-ta-whiteboard NEW / 2026-12-15 palworld-manager v3.1.3-rhel9 / 2026-12-14 pdf-app v1.0.0-beta.2 / 2026-12-02 SoundDeck v2.0.0 / 2026-12-02 LuxDeck v2.0.0 / 2026-12-02 StreamStatus v2.0.0 / 2026-11-21 mc-portal-check v1.0.0+mc26.3"></picture>
 
-### FiveM
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/section-minecraft-dark.svg"><img src="assets/gen/section-minecraft-light.svg" width="100%" alt="Minecraft — 6"></picture>
+<a href="https://github.com/htani0817/mc-portal-check"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-mc-portal-check-dark.svg"><img src="assets/gen/tile-mc-portal-check-light.svg" width="50%" alt="mc-portal-check — ネザーゲートを建てる前に、既存ゲートとの干渉を画面に出す NeoForge 26.2 の Mod"></picture></a><a href="https://github.com/htani0817/mc-voice-chat"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-mc-voice-chat-dark.svg"><img src="assets/gen/tile-mc-voice-chat-light.svg" width="50%" alt="mc-voice-chat — 近くにいるプレイヤーとだけ話せる NeoForge 26.2 のボイスチャット Mod。通話とパーティーVCも"></picture></a><a href="https://github.com/htani0817/mc-server-link"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-mc-server-link-dark.svg"><img src="assets/gen/tile-mc-server-link-light.svg" width="50%" alt="mc-server-link — 別々に建てたサーバー同士を、プロキシなしで行き来できるようにする NeoForge 26.2 の Mod"></picture></a><a href="https://github.com/htani0817/mc-server-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-mc-server-manager-dark.svg"><img src="assets/gen/tile-mc-server-manager-light.svg" width="50%" alt="mc-server-manager — Minecraft サーバーの管理画面をサーバーの中から配信する NeoForge 26.2 のサーバー専用 Mod（MC REST API が必要）"></picture></a><a href="https://github.com/htani0817/mc-rest-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-mc-rest-api-dark.svg"><img src="assets/gen/tile-mc-rest-api-light.svg" width="50%" alt="mc-rest-api — Minecraft サーバーの情報取得と操作を REST API（JSON）で行える NeoForge 26.2 のサーバー専用 Mod"></picture></a><a href="https://github.com/htani0817/mc-player-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-mc-player-sync-dark.svg"><img src="assets/gen/tile-mc-player-sync-light.svg" width="50%" alt="mc-player-sync — インベントリ・経験値・体力などを MySQL / MariaDB で複数の Minecraft サーバーに同期する Bukkit / Paper プラグイン（26 系）"></picture></a>
 
-| リポジトリ | 内容 |
-| --- | --- |
-| [FiveM-ta-movie-player](https://github.com/htani0817/FiveM-ta-movie-player) | ゲーム内で YouTube・Twitch の動画を視聴・共有するスクリプト。近くの人と再生位置を同期、街にスクリーンも置ける |
-| [FiveM-ta-arcade](https://github.com/htani0817/FiveM-ta-arcade) | ゲームセンターのスクリプト（Qbox）。自作の台と椅子のパチスロ「夜祭」、玉の物理計算つきのパチンコ「宵花火」と、台を置く管理画面 |
-| [FiveM-ta-fishing](https://github.com/htani0817/FiveM-ta-fishing) | 釣りのスクリプト（Qbox）。釣りレベル、5段階のグレード、漁師 NPC の店と相場、ランキング |
-| [FiveM-ta-jobswitch](https://github.com/htani0817/FiveM-ta-jobswitch) | ジョブ切り替えのスクリプト（Qbox）。J キーで切り替え・出勤・退勤 |
-| [FiveM-ta-chattab](https://github.com/htani0817/FiveM-ta-chattab) | チャットで / コマンドを Tab キーで補完するスクリプト |
-| [FiveM-ta-dealer](https://github.com/htani0817/FiveM-ta-dealer) | 車・船・飛行機のディーラーのスクリプト（Qbox）。選んだ乗り物の実物をプレビュー、専用の空間で試乗、単色の塗装を選んで購入 |
-| [FiveM-ta-nametag](https://github.com/htani0817/FiveM-ta-nametag) | 頭上のネームタグのスクリプト（Qbox）。ラジアルメニューから設定、ID・名前・肩書・役職・配信中マークと色・大きさを本人が選び、保存前にプレビュー |
-| [FiveM-ta-nails](https://github.com/htani0817/FiveM-ta-nails) | ネイルサロンのスクリプト（Qbox）。10 本の指ごとに形・柄・色を選び、指先に自作の爪のモデルを付ける。施術中は手を上げて爪を見せる |
-| [FiveM-ta-whiteboard](https://github.com/htani0817/FiveM-ta-whiteboard) | ホワイトボードのスクリプト（Qbox）。床に置くか壁に掛け、ペン・図形・文字で書いた絵がボードの面に映り、周りの人にも見える。ボードと絵は DB に残る |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/section-fivem-dark.svg"><img src="assets/gen/section-fivem-light.svg" width="100%" alt="FiveM — 9"></picture>
+<a href="https://github.com/htani0817/FiveM-ta-whiteboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-whiteboard-dark.svg"><img src="assets/gen/tile-fivem-ta-whiteboard-light.svg" width="50%" alt="FiveM-ta-whiteboard — FiveM (Qbox) 床にも壁にも置けるホワイトボード"></picture></a><a href="https://github.com/htani0817/FiveM-ta-nails"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-nails-dark.svg"><img src="assets/gen/tile-fivem-ta-nails-light.svg" width="50%" alt="FiveM-ta-nails — FiveM（Qbox）のネイルサロン。10 本の指ごとに形・柄・色を選び、指先に自作の爪のモデルを付ける。施術中は手を上げて爪を見せるポーズ"></picture></a><a href="https://github.com/htani0817/FiveM-ta-nametag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-nametag-dark.svg"><img src="assets/gen/tile-fivem-ta-nametag-light.svg" width="50%" alt="FiveM-ta-nametag — FiveM（Qbox）の頭上のネームタグ。ラジアルメニューから設定・プレビュー・ID/名前/肩書/役職/配信中マークと色・大きさを本人が選ぶ"></picture></a><a href="https://github.com/htani0817/FiveM-ta-dealer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-dealer-dark.svg"><img src="assets/gen/tile-fivem-ta-dealer-light.svg" width="50%" alt="FiveM-ta-dealer — FiveM（Qbox）の車・船・飛行機のディーラー。実物のプレビュー・専用空間での試乗・単色の塗装"></picture></a><a href="https://github.com/htani0817/FiveM-ta-arcade"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-arcade-dark.svg"><img src="assets/gen/tile-fivem-ta-arcade-light.svg" width="50%" alt="FiveM-ta-arcade — FiveM（Qbox）のゲームセンター。パチスロ「夜祭」と管理画面"></picture></a><a href="https://github.com/htani0817/FiveM-ta-jobswitch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-jobswitch-dark.svg"><img src="assets/gen/tile-fivem-ta-jobswitch-light.svg" width="50%" alt="FiveM-ta-jobswitch — FiveM（Qbox）のジョブ切り替え。J キーで出勤・退勤・切り替え"></picture></a><a href="https://github.com/htani0817/FiveM-ta-fishing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-fishing-dark.svg"><img src="assets/gen/tile-fivem-ta-fishing-light.svg" width="50%" alt="FiveM-ta-fishing — FiveM（Qbox）の釣り。レベル・グレード・漁師 NPC・相場・ランキング"></picture></a><a href="https://github.com/htani0817/FiveM-ta-chattab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-chattab-dark.svg"><img src="assets/gen/tile-fivem-ta-chattab-light.svg" width="50%" alt="FiveM-ta-chattab — FiveM のチャットで / コマンドを Tab キーで補完するリソース"></picture></a><a href="https://github.com/htani0817/FiveM-ta-movie-player"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-fivem-ta-movie-player-dark.svg"><img src="assets/gen/tile-fivem-ta-movie-player-light.svg" width="100%" alt="FiveM-ta-movie-player — ゲーム内で YouTube・Twitch の動画を視聴・共有するスクリプト。近くの人と再生位置を同期、街にスクリーンも置ける"></picture></a>
 
-### Windows アプリ
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/section-aws-dark.svg"><img src="assets/gen/section-aws-light.svg" width="100%" alt="AWS・ブラウザ拡張 — 1"></picture>
+<a href="https://github.com/htani0817/account-deck-for-aws"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-account-deck-for-aws-dark.svg"><img src="assets/gen/tile-account-deck-for-aws-light.svg" width="100%" alt="account-deck-for-aws — AWS のサインイン画面とスイッチロールを一覧にまとめ、ワンクリックで開く Chrome 拡張機能"></picture></a>
 
-| リポジトリ | 内容 |
-| --- | --- |
-| [SoundDeck](https://github.com/htani0817/SoundDeck) | Windows 11 向けの音量ミキサー（アプリ別音量・出力先、プロファイル、ダッキング） |
-| [LuxDeck](https://github.com/htani0817/LuxDeck) | Windows 11 向けのモニター明るさ調整（DDC/CI でモニターごとの明るさ・コントラスト、プリセット、ホットキー） |
-| [IslandBar](https://github.com/htani0817/IslandBar) | 画面の上端中央に、再生中の曲と通知を出す常駐アプリ（β版） |
-| [StreamStatus](https://github.com/htani0817/StreamStatus) | Twitch の配信タイトル・カテゴリ・タグをプリセットから一発で切り替えるアプリ（配信回数の自動挿入、告知文のコピー） |
-| [pdf-app](https://github.com/htani0817/pdf-app) | 通信をしない PDF 編集アプリ。書き込み・ページの整理・分割・結合・2 つの版の比較・OCR（β版） |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/section-windows-dark.svg"><img src="assets/gen/section-windows-light.svg" width="100%" alt="Windows アプリ — 5"></picture>
+<a href="https://github.com/htani0817/pdf-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-pdf-app-dark.svg"><img src="assets/gen/tile-pdf-app-light.svg" width="50%" alt="pdf-app — 通信をしない Windows 向けの PDF 編集アプリ"></picture></a><a href="https://github.com/htani0817/StreamStatus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-streamstatus-dark.svg"><img src="assets/gen/tile-streamstatus-light.svg" width="50%" alt="StreamStatus — Twitch の配信タイトル・カテゴリ・タグをプリセットから一発で切り替える Windows アプリ"></picture></a><a href="https://github.com/htani0817/SoundDeck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-sounddeck-dark.svg"><img src="assets/gen/tile-sounddeck-light.svg" width="50%" alt="SoundDeck — Windows 11 向けの音量ミキサー（アプリ別音量・出力先、プロファイル、ダッキング）"></picture></a><a href="https://github.com/htani0817/LuxDeck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-luxdeck-dark.svg"><img src="assets/gen/tile-luxdeck-light.svg" width="50%" alt="LuxDeck — Windows 11 向けのモニター明るさ調整（DDC/CI・内蔵画面、プリセット、ホットキー）"></picture></a><a href="https://github.com/htani0817/IslandBar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-islandbar-dark.svg"><img src="assets/gen/tile-islandbar-light.svg" width="100%" alt="IslandBar — Windows の画面の上端中央に、再生中の曲と通知を出す常駐アプリ（β版）"></picture></a>
 
-### AWS
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/section-misc-dark.svg"><img src="assets/gen/section-misc-light.svg" width="100%" alt="ゲームサーバー・Bot・その他 — 3"></picture>
+<a href="https://github.com/htani0817/palworld-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-palworld-manager-dark.svg"><img src="assets/gen/tile-palworld-manager-light.svg" width="50%" alt="palworld-manager — Palworld専用のブラウザベース管理UI（FastAPI + Vanilla JS）"></picture></a><a href="https://github.com/htani0817/discord-youtube-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-discord-youtube-bot-dark.svg"><img src="assets/gen/tile-discord-youtube-bot-light.svg" width="50%" alt="discord-youtube-bot — Discord で共有された曲を YouTube のプレイリストに登録する Bot"></picture></a><a href="https://github.com/htani0817/click-game"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/tile-click-game-dark.svg"><img src="assets/gen/tile-click-game-light.svg" width="100%" alt="click-game — Amazon Q CLI で作ったクリックゲーム"></picture></a>
 
-| リポジトリ | 内容 |
-| --- | --- |
-| [account-deck-for-aws](https://github.com/htani0817/account-deck-for-aws) | AWS のサインイン画面とスイッチロールを一覧にまとめる Chrome 拡張機能 |
+<p align="center"><a href="https://x.com/tani_stream_00">X</a> · <a href="https://qiita.com/htani0817">Qiita</a></p>
 
-### ゲームサーバー・Bot・その他
-
-| リポジトリ | 内容 |
-| --- | --- |
-| [palworld-manager](https://github.com/htani0817/palworld-manager) | Palworld 専用サーバーのブラウザ管理UI（FastAPI + Vanilla JS） |
-| [discord-youtube-bot](https://github.com/htani0817/discord-youtube-bot) | Discord で共有された曲を YouTube のプレイリストに登録する Bot |
-| [click-game](https://github.com/htani0817/click-game) | Amazon Q CLI で作ったクリックゲーム |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/footer-dark.svg"><img src="assets/gen/footer-light.svg" width="100%" alt="自動更新の説明"></picture>
+<!-- profile:end -->
