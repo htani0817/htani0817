@@ -1,7 +1,7 @@
 <!-- profile:start -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/hero-dark.svg"><img src="assets/gen/hero-light.svg" width="100%" alt="htani0817 — AWS インフラエンジニア"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/stats-dark.svg"><img src="assets/gen/stats-light.svg" width="100%" alt="Activity — 過去1年のコントリビューション 332 / コミット 215 / 言語: Rust 21.3%, Lua 19.5%, JavaScript 17.4%, Java 13.6%, C# 9.7%, Python 7.4%, その他 11.2%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/stats-dark.svg"><img src="assets/gen/stats-light.svg" width="100%" alt="Activity — 過去1年のコントリビューション 335 / コミット 217 / 言語: Rust 21.2%, Lua 19.7%, JavaScript 17.3%, Java 13.5%, C# 9.6%, Python 7.4%, その他 11.2%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/recent-dark.svg"><img src="assets/gen/recent-light.svg" width="100%" alt="最近の動き — 2026-12-24 palworld-manager v1.0.4-ubuntu26.04 / 2026-12-15 FiveM-ta-whiteboard NEW / 2026-12-14 pdf-app v1.0.0-beta.2 / 2026-12-02 SoundDeck v2.0.0 / 2026-12-02 LuxDeck v2.0.0 / 2026-12-02 StreamStatus v2.0.0 / 2026-11-21 mc-portal-check v1.0.0+mc26.3"></picture>
 
